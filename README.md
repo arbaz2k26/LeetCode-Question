@@ -70,4 +70,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/arbaz2k26/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0627-swap-sex-of-employees](https://github.com/arbaz2k26/LeetCode/tree/main/0627-swap-sex-of-employees/) | Easy |
 <!---LeetCode Topics End-->
