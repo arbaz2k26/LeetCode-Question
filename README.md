@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/arbaz2k26/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/arbaz2k26/LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/arbaz2k26/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [3978-unique-middle-element](https://github.com/arbaz2k26/LeetCode/tree/main/3978-unique-middle-element/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -42,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/arbaz2k26/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
+| [3978-unique-middle-element](https://github.com/arbaz2k26/LeetCode/tree/main/3978-unique-middle-element/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
