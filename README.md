@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-squares-of-a-sorted-array](https://github.com/arbaz2k26/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/arbaz2k26/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/arbaz2k26/LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/arbaz2k26/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [3978-unique-middle-element](https://github.com/arbaz2k26/LeetCode/tree/main/3978-unique-middle-element/) | Easy |
 ## Hash Table
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0119-pascals-triangle-ii](https://github.com/arbaz2k26/LeetCode/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/arbaz2k26/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/arbaz2k26/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -61,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/arbaz2k26/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/arbaz2k26/LeetCode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/arbaz2k26/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -89,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/arbaz2k26/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
