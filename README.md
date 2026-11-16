@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/arbaz2k26/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0066-plus-one](https://github.com/arbaz2k26/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 ## Matrix
