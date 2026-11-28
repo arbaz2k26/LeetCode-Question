@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/arbaz2k26/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/arbaz2k26/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/arbaz2k26/LeetCode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3978-unique-middle-element](https://github.com/arbaz2k26/LeetCode/tree/main/3978-unique-middle-element/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -99,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0007-reverse-integer](https://github.com/arbaz2k26/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0066-plus-one](https://github.com/arbaz2k26/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arbaz2k26/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/arbaz2k26/LeetCode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
