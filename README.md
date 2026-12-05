@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0197-rising-temperature](https://github.com/arbaz2k26/LeetCode/tree/main/0197-rising-temperature/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/arbaz2k26/LeetCode/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/arbaz2k26/LeetCode/tree/main/1667-fix-names-in-a-table/) | Easy |
 ## String
