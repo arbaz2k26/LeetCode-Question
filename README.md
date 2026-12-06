@@ -110,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0197-rising-temperature](https://github.com/arbaz2k26/LeetCode/tree/main/0197-rising-temperature/) | Easy |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/arbaz2k26/LeetCode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/arbaz2k26/LeetCode/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/arbaz2k26/LeetCode/tree/main/1667-fix-names-in-a-table/) | Easy |
 ## String
