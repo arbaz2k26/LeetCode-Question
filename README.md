@@ -117,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/arbaz2k26/LeetCode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0601-human-traffic-of-stadium](https://github.com/arbaz2k26/LeetCode/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0627-swap-sex-of-employees](https://github.com/arbaz2k26/LeetCode/tree/main/0627-swap-sex-of-employees/) | Easy |
+| [1045-customers-who-bought-all-products](https://github.com/arbaz2k26/LeetCode/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1667-fix-names-in-a-table](https://github.com/arbaz2k26/LeetCode/tree/main/1667-fix-names-in-a-table/) | Easy |
 ## String
 | Problem Name | Difficulty |
