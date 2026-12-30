@@ -162,4 +162,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/arbaz2k26/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+## Shell
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0195-tenth-line](https://github.com/arbaz2k26/LeetCode/tree/main/0195-tenth-line/) | Easy |
 <!---LeetCode Topics End-->
